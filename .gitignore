@@ -1,0 +1,15 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+crash.log
+
+
+Git commands:
+===========
+# Add Linux hashes to the lock file 
+
+cd terraform
+terraform providers lock -platform=linux_amd64 -platform=windows_amd64
+cd ..
